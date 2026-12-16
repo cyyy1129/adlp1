@@ -1,5 +1,6 @@
 
-# Project Name : Blue
+# Project Name : Bleu 
+badge for this project: 4th place in ADLP for Girls x Codex National Hackathon
 Deployed live URL: [adlp1.vercel.app](https://adlp1.vercel.app/)
 
 A proprietary application focused on intelligent, personalized demand forecasting and a seamless user experience.
